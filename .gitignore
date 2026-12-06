@@ -54,9 +54,9 @@ typings/
 # dotenv environment variables file
 .env
 
-# gatsby files
-.cache/
-public
+# Vite / Vike build output
+dist/
+.vite/
 
 # Mac files
 .DS_Store

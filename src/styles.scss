@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f5f5f5;
+}
+
+body {
+  margin: 0;
+  color: #20232a;
+  font-family: "Source Sans 3", sans-serif;
+}
+
+h1 {
+  font-family: Raleway, sans-serif;
+  font-weight: normal
+}
+
+.landing-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 2rem;
+}
+
+.business-card {
+  padding: 3rem 2rem;
+  border: 0.3vh solid #000;
+  background: #fff;
+  box-shadow: 1.5rem 1.5rem #000;
+  text-align: center;
+}
+
+.avatar {
+  display: block;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+}
+
+.business-card h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 2.5rem);
+}
+
+.role {
+  margin: 0.75rem 0 1.5rem;
+  font-size: 1.25rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #20232a;
+  border-radius: 7px;
+  color: #20232a;
+  text-decoration: none;
+}
+
+.social-link:hover,
+.social-link:focus-visible {
+  background: #20232a;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .landing-page {
+    padding: 1.5rem;
+  }
+
+  .business-card {
+    padding: 2.5rem 1.25rem;
+    box-shadow: 1rem 1rem #000;
+  }
+}
