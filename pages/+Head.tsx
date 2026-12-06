@@ -1,5 +1,5 @@
 const siteUrl = "https://www.williamabreu.net"
-const description = "William Abreu personal website."
+const description = "William Abreu is a Senior Software Engineer and Tech Lead specializing in software architecture, cloud infrastructure, networking, technology strategy, and engineering leadership."
 
 export function Head() {
   return (
