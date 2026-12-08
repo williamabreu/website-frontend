@@ -4,7 +4,7 @@ A static, prerendered React landing page built with TypeScript, Vike, and Vite.
 
 ## Requirements
 
-- Node.js 26.14.0 or newer
+- Node.js 26.x
 
 ## Local development
 
@@ -21,7 +21,7 @@ npm run build
 npm run preview
 ```
 
-Vike prerenders the page during the build. The deployable static files are written to `dist/client`.
+Vike prerenders the page during the build. The Vercel adapter writes the deployment output to `.vercel/output` and keeps prerendered files under `dist/client` as build artifacts.
 
 ## Google Analytics 4
 
@@ -31,4 +31,4 @@ When configured, the page records GA4 page views and sends a `linkedin_click` ev
 
 ## Vercel
 
-Import the Git repository into Vercel. Use `npm run build` as the build command and `dist/client` as the output directory. Vercel can also detect Vite automatically. Set the `VITE_GA_MEASUREMENT_ID` environment variable in the Vercel project settings before building production deployments.
+Import the Git repository into Vercel and use `npm run build` as the build command. The Vercel adapter creates `.vercel/output`; do not override it with `dist/client` as the output directory. Set the `VITE_GA_MEASUREMENT_ID` environment variable in the Vercel project settings before building production deployments.

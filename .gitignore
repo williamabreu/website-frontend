@@ -57,6 +57,7 @@ typings/
 # Vite / Vike build output
 dist/
 .vite/
+.vercel/
 
 # Mac files
 .DS_Store
