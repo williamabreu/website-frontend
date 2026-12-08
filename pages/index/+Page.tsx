@@ -1,6 +1,5 @@
 import { useEffect } from "react"
 import { FaLinkedin } from "react-icons/fa"
-import profileImage from "../../public/favicon.png"
 
 declare global {
   interface Window {
@@ -34,7 +33,7 @@ export default function Page() {
     <main className="landing-page">
       <GoogleAnalytics />
       <section className="business-card" aria-labelledby="profile-name">
-        <img className="avatar" src={profileImage} alt="William Abreu logo" />
+        <img className="avatar" src="./favicon.png" alt="William Abreu logo" />
         <h1 id="profile-name">William Abreu</h1>
         <p className="role">Senior Software Engineer</p>
         <a
